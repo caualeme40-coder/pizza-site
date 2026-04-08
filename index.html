@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizzaria Sabor Italiano</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      display: grid;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background: #b22222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .card h2 {
+      margin: 10px 0;
+      color: #b22222;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #b22222;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #8b1a1a;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pizzaria Sabor Italiano 🍕</h1>
+    <p>As melhores pizzas da cidade!</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=800&q=60" alt="Pizza Calabresa">
+      <h2>Calabresa</h2>
+      <p>Deliciosa pizza com calabresa e cebola.</p>
+      <button class="btn" onclick="comprar('Calabresa')">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1548365328-9f547fb0953d?auto=format&fit=crop&w=800&q=60" alt="Pizza Mussarela">
+      <h2>Mussarela</h2>
+      <p>Clássica pizza com muito queijo.</p>
+      <button class="btn" onclick="comprar('Mussarela')">Comprar</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143?auto=format&fit=crop&w=800&q=60" alt="Pizza Portuguesa">
+      <h2>Portuguesa</h2>
+      <p>Com presunto, ovo, cebola e azeitona.</p>
+      <button class="btn" onclick="comprar('Portuguesa')">Comprar</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Pizzaria Sabor Italiano | Contato: (71) 99999-9999</p>
+  </footer>
+
+  <script>
+    function comprar(sabor) {
+      alert('Você escolheu a pizza de ' + sabor + '!');
+    }
+  </script>
+
+</body>
+</html>
